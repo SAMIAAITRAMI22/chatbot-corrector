@@ -29,3 +29,4 @@ uploads/
 # Systeme
 .DS_Store
 Thumbs.db
+*.keystore
